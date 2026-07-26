@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Dependencies
+node_modules/
+
+# Build / archives
+*.tar.gz
+
+# IDE
+.idea/
+.vscode/
+.qoder/
